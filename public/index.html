@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What If Your World Were to End Within 12–24 Months? — Your World Is About to Change</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- SCREEN 1: CLEAN FOCUSED LANDING ENTRANCE -->
+  <section id="view-home" class="view view-home active" aria-label="Welcome">
+    <div class="home-inner">
+      <span class="kicker-gold">YOUR WORLD IS ABOUT TO CHANGE</span>
+      <h1 class="home-headline">
+        What if your world were to end within the next 12 to 24 months?
+      </h1>
+      <p class="home-sub">
+        Would you keep following the same plans? Watch the documentary exploring how AI and automation could reshape work and society — then join a live voice discussion.
+      </p>
+
+      <div class="choice-grid">
+        <button id="goWatchBtn" class="choice-card choice-watch" type="button">
+          <span class="choice-icon">▶</span>
+          <span class="choice-title">Watch the Video</span>
+          <span class="choice-desc">33-minute HD documentary with captions &amp; 26 chapters</span>
+        </button>
+
+        <button id="goDiscussBtn" class="choice-card choice-discuss" type="button">
+          <span class="choice-icon">🎙️</span>
+          <span class="choice-title">Discuss the Video</span>
+          <span class="choice-desc">Join a live voice or text conversation &amp; share your thoughts</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 2: DEDICATED VIDEO THEATER -->
+  <section id="view-watch" class="view view-sub" aria-label="Watch the Video" hidden>
+    <header class="sub-topbar">
+      <button class="btn btn-ghost" data-nav="home" type="button">← Home</button>
+      <div class="sub-title-wrap">
+        <span class="kicker-gold">YOUR WORLD IS ABOUT TO CHANGE</span>
+        <span id="activeSceneBadge" class="scene-pill">Scene 01 / 26</span>
+      </div>
+      <button class="btn btn-mint" data-nav="discuss" type="button">Discuss the Video →</button>
+    </header>
+
+    <main class="watch-container">
+      <div class="video-shell">
+        <div id="ytPlayerWrap" style="width:100%;aspect-ratio:16/9;background:#08111d;display:flex;align-items:center;justify-content:center;">
+          <div id="ytPlayer"></div>
+          <div id="ytPlaceholder" hidden style="padding:32px;text-align:center;max-width:560px;">
+            <p style="font-size:18px;font-weight:700;margin:0 0 8px;">Add Your YouTube Video ID to Enable Streaming</p>
+            <p class="muted-text">Upload <code>Your_World_Is_About_to_Change_Three_Voice.mp4</code> to YouTube, then paste the 11-character video ID into <code>public/config.js</code> (or open this page with <code>?v=YOUR_VIDEO_ID</code>).</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="now-playing-bar">
+        <div>
+          <div id="npAct" class="np-act">I — Awakening</div>
+          <div id="npTitle" class="np-title">01. The future you are preparing for</div>
+          <div id="npSoundbite" class="np-soundbite">“What if the world you are preparing for no longer exists?”</div>
+        </div>
+        <button id="discussSceneBtn" class="btn btn-gold" type="button">Discuss This Scene</button>
+      </div>
+
+      <details class="chapters-drawer">
+        <summary>
+          <span>Browse All 26 Chapters</span>
+          <span id="runtimeLabel" class="muted-text">33:51</span>
+        </summary>
+        <div id="chaptersList" class="chapters-list" role="list"></div>
+      </details>
+    </main>
+  </section>
+
+  <!-- SCREEN 3: DEDICATED VOICE & TEXT DISCUSSION -->
+  <section id="view-discuss" class="view view-sub" aria-label="Discuss the Video" hidden>
+    <header class="sub-topbar">
+      <button class="btn btn-ghost" data-nav="home" type="button">← Home</button>
+      <div class="sub-title-wrap">
+        <span class="kicker-mint">VOICE DISCUSSION</span>
+      </div>
+      <div class="sub-actions">
+        <button class="btn btn-ghost" data-nav="watch" type="button">Watch Video</button>
+        <a class="btn btn-ghost" href="/api/export/discussions.csv" download title="Download all logged discussions as an Excel-ready CSV spreadsheet">Export CSV</a>
+      </div>
+    </header>
+
+    <main class="discuss-container">
+      <div class="voice-card">
+        <div class="voice-header">
+          <div>
+            <h2>Talk Through Your Thoughts</h2>
+            <p class="muted-text">Tap the microphone to speak, or type below. Every conversation is automatically saved for review.</p>
+          </div>
+          <label class="toggle-wrap" title="Use Gemini 3.8 Flash TTS studio voices instead of instant browser voice">
+            <input type="checkbox" id="studioVoiceToggle" />
+            <span>Studio Voices</span>
+          </label>
+        </div>
+
+        <div class="persona-strip" role="radiogroup" aria-label="Choose who to talk with">
+          <button class="persona-btn active" data-persona="guide" type="button">
+            <strong>Host</strong><span>Overview</span>
+          </button>
+          <button class="persona-btn" data-persona="david" type="button">
+            <strong>David</strong><span>Technology</span>
+          </button>
+          <button class="persona-btn" data-persona="sarah" type="button">
+            <strong>Sarah</strong><span>Society</span>
+          </button>
+          <button class="persona-btn" data-persona="emma" type="button">
+            <strong>Emma</strong><span>Student view</span>
+          </button>
+        </div>
+
+        <div class="mic-stage">
+          <button id="micBtn" class="mic-button" type="button" aria-label="Start speaking">
+            <span class="mic-icon">🎙️</span>
+            <span id="micLabel" class="mic-label">Tap to Speak</span>
+          </button>
+          <div class="mic-controls">
+            <label class="inline-check">
+              <input type="checkbox" id="autoSpeakToggle" checked />
+              <span>Speak replies aloud</span>
+            </label>
+            <label class="inline-check">
+              <input type="checkbox" id="handsFreeToggle" />
+              <span>Hands-free mode</span>
+            </label>
+            <button id="stopAudioBtn" class="btn btn-ghost btn-sm" type="button">Stop Audio</button>
+          </div>
+          <div id="voiceStatus" class="voice-status">Ready — tap the microphone or pick a question below.</div>
+        </div>
+
+        <div class="starter-prompts">
+          <button class="chip" type="button">How do I explain this to a teenager?</button>
+          <button class="chip" type="button">Why could automation accelerate so fast?</button>
+          <button class="chip" type="button">What should high school seniors plan for?</button>
+          <button class="chip" type="button">How do we avoid concentrated ownership?</button>
+        </div>
+
+        <div id="chatLog" class="chat-log" aria-live="polite">
+          <div class="msg msg-assistant">
+            <div class="msg-meta">Documentary Guide</div>
+            <p>Welcome! What stood out most to you — or what question is on your mind after watching?</p>
+          </div>
+        </div>
+
+        <form id="textForm" class="chat-input-row">
+          <input id="textInput" type="text" placeholder="Type a question or reaction..." autocomplete="off" />
+          <button class="btn btn-mint" type="submit">Send</button>
+        </form>
+      </div>
+
+      <details class="reflections-drawer">
+        <summary>
+          <span>Leave a Public Reflection</span>
+          <a class="muted-text" href="/api/export/reflections.csv" download onclick="event.stopPropagation()">Download CSV</a>
+        </summary>
+        <div class="reflections-body">
+          <form id="reflectionForm" class="reflection-form">
+            <div class="form-row">
+              <input id="refName" type="text" placeholder="Your name (optional)" maxlength="60" />
+              <select id="refRole">
+                <option value="Viewer">Viewer</option>
+                <option value="Student / Teenager">Student / Teenager</option>
+                <option value="Parent / Grandparent">Parent / Grandparent</option>
+                <option value="Educator">Educator</option>
+                <option value="Business / Policy Leader">Business / Policy Leader</option>
+              </select>
+              <button id="dictateRefBtn" class="btn btn-ghost" type="button">🎙️ Dictate</button>
+            </div>
+            <textarea id="refMessage" rows="3" placeholder="Share what you think of this video..." required></textarea>
+            <div class="form-actions">
+              <span id="refStatus" class="muted-text"></span>
+              <button class="btn btn-gold" type="submit">Post Reflection</button>
+            </div>
+          </form>
+          <div id="reflectionsList" class="reflections-list"></div>
+        </div>
+      </details>
+    </main>
+  </section>
+
+  <script src="/config.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

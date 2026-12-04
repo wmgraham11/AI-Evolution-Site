@@ -1,0 +1,32 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+  included_files = ["data/**"]
+
+[[redirects]]
+  from = "/api/discuss"
+  to = "/.netlify/functions/discuss"
+  status = 200
+
+[[redirects]]
+  from = "/api/tts"
+  to = "/.netlify/functions/tts"
+  status = 200
+
+[[redirects]]
+  from = "/api/reflections"
+  to = "/.netlify/functions/reflections"
+  status = 200
+
+[[redirects]]
+  from = "/api/export/discussions.csv"
+  to = "/.netlify/functions/export-csv?type=discussions"
+  status = 200
+
+[[redirects]]
+  from = "/api/export/reflections.csv"
+  to = "/.netlify/functions/export-csv?type=reflections"
+  status = 200

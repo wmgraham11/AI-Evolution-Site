@@ -1,0 +1,344 @@
+{
+  "title": "Your World Is About to Change",
+  "total_duration_sec": 2031.592,
+  "chapters": [
+    {
+      "scene_number": 1,
+      "part": "I — Awakening",
+      "title": "The future you are preparing for",
+      "speakers": [
+        "Emma",
+        "Sarah"
+      ],
+      "start_sec": 0.0,
+      "end_sec": 189.96,
+      "duration_sec": 188.31,
+      "soundbite": "What if the world you are preparing for no longer exists?"
+    },
+    {
+      "scene_number": 2,
+      "part": "I — Awakening",
+      "title": "A tool or a transformation?",
+      "speakers": [
+        "David",
+        "Emma"
+      ],
+      "start_sec": 189.96,
+      "end_sec": 260.774,
+      "duration_sec": 68.414,
+      "soundbite": "A better tool can become an entirely different system."
+    },
+    {
+      "scene_number": 3,
+      "part": "II — Seeing the transformation",
+      "title": "First, AI helps people work",
+      "speakers": [
+        "David",
+        "Emma"
+      ],
+      "start_sec": 260.774,
+      "end_sec": 318.179,
+      "duration_sec": 55.755,
+      "soundbite": "First, AI helps people do their work."
+    },
+    {
+      "scene_number": 4,
+      "part": "II — Seeing the transformation",
+      "title": "AI gets better",
+      "speakers": [
+        "David",
+        "Emma"
+      ],
+      "start_sec": 318.179,
+      "end_sec": 378.125,
+      "duration_sec": 58.296,
+      "soundbite": "First, you check the AI. Then AI can check itself."
+    },
+    {
+      "scene_number": 5,
+      "part": "II — Seeing the transformation",
+      "title": "AI learns to create automation",
+      "speakers": [
+        "David",
+        "Emma"
+      ],
+      "start_sec": 378.125,
+      "end_sec": 453.203,
+      "duration_sec": 73.428,
+      "soundbite": "AI is learning to create automation."
+    },
+    {
+      "scene_number": 6,
+      "part": "II — Seeing the transformation",
+      "title": "Give machines an objective",
+      "speakers": [
+        "David",
+        "Emma"
+      ],
+      "start_sec": 453.203,
+      "end_sec": 518.21,
+      "duration_sec": 63.357,
+      "soundbite": "Stop telling machines how. Tell them what to accomplish."
+    },
+    {
+      "scene_number": 7,
+      "part": "II — Seeing the transformation",
+      "title": "Connect the systems",
+      "speakers": [
+        "David",
+        "Emma"
+      ],
+      "start_sec": 518.21,
+      "end_sec": 579.556,
+      "duration_sec": 59.696,
+      "soundbite": "The work continues. The workers disappear."
+    },
+    {
+      "scene_number": 8,
+      "part": "II — Seeing the transformation",
+      "title": "Redesign the work",
+      "speakers": [
+        "David",
+        "Emma"
+      ],
+      "start_sec": 579.556,
+      "end_sec": 665.527,
+      "duration_sec": 84.321,
+      "soundbite": "AI doesn’t have to learn your job if it can eliminate the need for it."
+    },
+    {
+      "scene_number": 9,
+      "part": "II — Seeing the transformation",
+      "title": "What about experience?",
+      "speakers": [
+        "Emma",
+        "David"
+      ],
+      "start_sec": 665.527,
+      "end_sec": 728.277,
+      "duration_sec": 61.1,
+      "soundbite": "The expertise still exists. The need for it may not."
+    },
+    {
+      "scene_number": 10,
+      "part": "II — Seeing the transformation",
+      "title": "Who handles the unexpected?",
+      "speakers": [
+        "Emma",
+        "David"
+      ],
+      "start_sec": 728.277,
+      "end_sec": 799.463,
+      "duration_sec": 69.536,
+      "soundbite": "One person’s experience versus the recorded experience of humanity."
+    },
+    {
+      "scene_number": 11,
+      "part": "II — Seeing the transformation",
+      "title": "Collective machine experience",
+      "speakers": [
+        "David",
+        "Emma"
+      ],
+      "start_sec": 799.463,
+      "end_sec": 870.943,
+      "duration_sec": 69.08,
+      "soundbite": "Machines need not wait thirty years to acquire thirty years of experience."
+    },
+    {
+      "scene_number": 12,
+      "part": "III — Why the change could accelerate",
+      "title": "Automating automation",
+      "speakers": [
+        "David",
+        "Emma"
+      ],
+      "start_sec": 870.943,
+      "end_sec": 941.594,
+      "duration_sec": 69.001,
+      "soundbite": "We are automating the process of automating."
+    },
+    {
+      "scene_number": 13,
+      "part": "III — Why the change could accelerate",
+      "title": "Think once, execute repeatedly",
+      "speakers": [
+        "David",
+        "Emma"
+      ],
+      "start_sec": 941.594,
+      "end_sec": 1016.813,
+      "duration_sec": 73.569,
+      "soundbite": "Use intelligence to figure it out. Use automation to do it millions of times."
+    },
+    {
+      "scene_number": 14,
+      "part": "III — Why the change could accelerate",
+      "title": "Why change could explode",
+      "speakers": [
+        "David",
+        "Emma"
+      ],
+      "start_sec": 1016.813,
+      "end_sec": 1095.712,
+      "duration_sec": 77.249,
+      "soundbite": "The technology accelerating change is itself becoming more powerful."
+    },
+    {
+      "scene_number": 15,
+      "part": "III — Why the change could accelerate",
+      "title": "Competition drives adoption",
+      "speakers": [
+        "David",
+        "Emma"
+      ],
+      "start_sec": 1095.712,
+      "end_sec": 1164.794,
+      "duration_sec": 66.682,
+      "soundbite": "A competitive advantage for one can become a necessity for all."
+    },
+    {
+      "scene_number": 16,
+      "part": "IV — The automated world",
+      "title": "Machines enter the physical world",
+      "speakers": [
+        "David",
+        "Emma"
+      ],
+      "start_sec": 1164.794,
+      "end_sec": 1231.387,
+      "duration_sec": 64.943,
+      "soundbite": "The factory doesn’t need people to come to work for it to work."
+    },
+    {
+      "scene_number": 17,
+      "part": "IV — The automated world",
+      "title": "Dark factories, warehouses and offices",
+      "speakers": [
+        "David",
+        "Emma"
+      ],
+      "start_sec": 1231.387,
+      "end_sec": 1302.908,
+      "duration_sec": 69.871,
+      "soundbite": "Dark factories. Dark warehouses. Dark offices. One automated world."
+    },
+    {
+      "scene_number": 18,
+      "part": "IV — The automated world",
+      "title": "Look at the whole world again",
+      "speakers": [
+        "David",
+        "Emma"
+      ],
+      "start_sec": 1302.908,
+      "end_sec": 1391.473,
+      "duration_sec": 86.165,
+      "soundbite": "Help people work. Do the work. Redesign the work. Automate automation. Reduce the need for labor."
+    },
+    {
+      "scene_number": 19,
+      "part": "V — Two possible futures",
+      "title": "What freedom could look like",
+      "speakers": [
+        "Sarah",
+        "Emma"
+      ],
+      "start_sec": 1391.473,
+      "end_sec": 1473.312,
+      "duration_sec": 80.189,
+      "soundbite": "Freedom from compulsory labor."
+    },
+    {
+      "scene_number": 20,
+      "part": "V — Two possible futures",
+      "title": "Who can afford the abundance?",
+      "speakers": [
+        "Sarah",
+        "Emma"
+      ],
+      "start_sec": 1473.312,
+      "end_sec": 1540.213,
+      "duration_sec": 65.251,
+      "soundbite": "When machines become the workers, how will people afford to be the customers?"
+    },
+    {
+      "scene_number": 21,
+      "part": "V — Two possible futures",
+      "title": "The crisis can start early",
+      "speakers": [
+        "Sarah",
+        "Emma"
+      ],
+      "start_sec": 1540.213,
+      "end_sec": 1613.787,
+      "duration_sec": 71.924,
+      "soundbite": "Fear of losing jobs can change the economy before jobs disappear."
+    },
+    {
+      "scene_number": 22,
+      "part": "V — Two possible futures",
+      "title": "Who owns the machines?",
+      "speakers": [
+        "Sarah",
+        "Emma"
+      ],
+      "start_sec": 1613.787,
+      "end_sec": 1712.643,
+      "duration_sec": 97.206,
+      "soundbite": "A society divided between those who own and those who depend."
+    },
+    {
+      "scene_number": 23,
+      "part": "V — Two possible futures",
+      "title": "Paradise or hell",
+      "speakers": [
+        "Sarah",
+        "Emma"
+      ],
+      "start_sec": 1712.643,
+      "end_sec": 1791.488,
+      "duration_sec": 76.445,
+      "soundbite": "The same technology. Two radically different futures."
+    },
+    {
+      "scene_number": 24,
+      "part": "VI — Help shape the future",
+      "title": "The decisions cannot wait",
+      "speakers": [
+        "Emma",
+        "Sarah"
+      ],
+      "start_sec": 1791.488,
+      "end_sec": 1866.919,
+      "duration_sec": 73.781,
+      "soundbite": "Prepare for a post-labor society before it arrives."
+    },
+    {
+      "scene_number": 25,
+      "part": "VI — Help shape the future",
+      "title": "Can you explain it?",
+      "speakers": [
+        "David",
+        "Emma"
+      ],
+      "start_sec": 1866.919,
+      "end_sec": 1941.284,
+      "duration_sec": 72.715,
+      "soundbite": "Understanding becomes powerful when you can explain it."
+    },
+    {
+      "scene_number": 26,
+      "part": "VI — Help shape the future",
+      "title": "The future is ours to shape",
+      "speakers": [
+        "Sarah",
+        "Emma"
+      ],
+      "start_sec": 1941.284,
+      "end_sec": 2031.594,
+      "duration_sec": 87.81,
+      "soundbite": "Understand it. Explain it. Discuss it. Help shape it."
+    }
+  ]
+}
